@@ -1,0 +1,19 @@
+display_name: "视频会议指挥调度系统招投标商机雷达"
+display_name_en: "Video Conference Command Dispatch Tender Radar"
+short_description: "发现视频会议指挥调度系统商机，核验协议与分辨率、MCU容量与并发路数、终端与调度席位规模及验收资质"
+description: "查询以视频会议指挥调度系统（MCU与会议终端、融合调度台与坐席、大屏拼接与图像处理器、录播存储与会议管理平台）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额筛选，输出清单；默认全国近30天第1页，分析默认近6个月采样。区分会议核心设备、指挥调度音视频、集成部署、运维保障四类形态；仅写「视频会议」「指挥调度」而未披露是音视频系统还是会务服务、会议室装修、无纸化软件、应急指挥业务平台、视频监控、大屏单采、广播扩声、应急通信装备、云会议订阅或同词异义品类的，标「系统标的待核验」；未披露协议与分辨率、MCU容量与并发路数、终端与点位数量、调度席位与大屏规模、录播存储容量、信创要求、计价与验收资质的标「系统范围待核验」。规格、数量、资质与计价以公告原文为准，不预设厂商型号，不代为选型或投标。排除会务服务、会议室装修、无纸化会议软件、应急指挥业务平台、视频监控、LED大屏单采、公共广播扩声、应急通信装备、云会议订阅、办公投影、教学录播、网络安全测评、布线机房工程、服务器存储。"
+default_prompt: "使用 $video-conference-command-dispatch-tender-opportunity-radar 查找视频会议指挥调度系统商机，并依据公告核验协议与分辨率、MCU容量与并发路数、终端与调度席位规模、录播存储容量及验收指标。"
+examples_zh:
+  - "查全国近30天视频会议指挥调度系统建设项目的招标公告，先看第1页。"
+  - "核验这份视频会议公告是否写明协议与分辨率、MCU容量与并发路数、终端与点位数量、调度席位与大屏规模、录播存储容量及验收资质要求。"
+  - "分析近6个月视频会议指挥调度系统公告的地区分布，区分会议核心设备、指挥调度音视频、集成部署、运维保障，说明样本范围与限制。"
+examples_en:
+  - "Find video conference and command dispatch system tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this video conference tender states the protocols and resolution, MCU capacity and concurrent calls, terminal and site counts, dispatch seats and video wall scale, recording capacity, acceptance metrics and qualifications."
+  - "Analyze the regional distribution of video conference and command dispatch notices over the last six months, separating conference core equipment, dispatch audio and video, integration and deployment, and upkeep and support, and state the sample limits."
+interface:
+  display_name: "视频会议指挥调度系统招投标商机雷达"
+  short_description: "发现视频会议指挥调度系统商机，核验协议与分辨率、MCU容量与并发路数、终端与调度席位规模及验收资质"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $video-conference-command-dispatch-tender-opportunity-radar 查找并核验视频会议指挥调度系统商机。"
